@@ -7,7 +7,8 @@ Sa contina admin comments de owner, ownerul poate sa dea super admin care are ac
 6 jucatori fiecare are cate o baza si pe serverele private jucatorul caruia ii apartine serverul are o baza si poate sa lase alti prieteni(pe cine vrea).
 Jucatori pot fura kendame de la uni la altii. Baza contine de inceput niste grati care nu permit Jucatorului sa intra dar decat ownerulsi super adminul
 iar gratile tin un minut si daca iti dai rebirth ati creste cu zece secunde. Rebirthurile se dau atunci cand aiun trilion coins si ai o kendama.
-Kendamele sunt de mai multe raritati cea mai slaba este "rare" dupaia este
+Kendamele sunt de mai multe raritati cea mai slaba este "rare" dupaia este "special" si cea mai buna este "og".La kendamela rare sunt cele fara firma
+cele special sunt kenbamele: krom,sweets,europa,usa,tera si X
 
 
 
