@@ -20,6 +20,8 @@ Admin comment de owner contine maximul de rebirth care este 20 mai contine si ca
 sa setezi ce event vrei(exista eventuri de taco de christmas si de horror).
 Admin coments contime doar maximul de rebirth coins cate vrei.
 
+###Cazul 2: Desfasurarea jocului
+
 
 
 
