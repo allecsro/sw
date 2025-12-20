@@ -15,7 +15,7 @@ Cazul 1: înscrierea jucatorului
 Pasul 1: creezi contul
 Admin comment de owner contine maximul de rebirth care este 20 mai contine si cate coins vrei si poti sa dai spawn la ce kendama vrei in baza ta si mai poti 
 sa setezi ce event vrei(exista eventuri de taco de christmas si de horror).
-Admin coments contime doar rebirth coins cate vrei.
+Admin coments contime doar maximul de rebirth coins cate vrei.
 
 
 
