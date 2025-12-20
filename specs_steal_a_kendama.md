@@ -8,8 +8,14 @@ Sa contina admin comments de owner, ownerul poate sa dea super admin care are ac
 Jucatori pot fura kendame de la uni la altii. Baza contine de inceput niste grati care nu permit Jucatorului sa intra dar decat ownerulsi super adminul
 iar gratile tin un minut si daca iti dai rebirth ati creste cu zece secunde. Rebirthurile se dau atunci cand aiun trilion coins si ai o kendama.
 Kendamele sunt de mai multe raritati cea mai slaba este "rare" dupaia este "special" si cea mai buna este "og".La kendamela rare sunt cele fara firma
-cele special sunt kenbamele: krom,sweets,europa,usa,tera si X
-
+cele special sunt kenbamele: krom,sweets,europa,usa,tera si X si cele og sunt Kendamele din aur de argint si de bronz.Si este un magazin de unde cumperi o 
+kendama decat care este in stoc.
+Cazuri de utilizare:
+Cazul 1: înscrierea jucatorului
+Pasul 1: creezi contul
+Admin comment de owner contine maximul de rebirth care este 20 mai contine si cate coins vrei si poti sa dai spawn la ce kendama vrei in baza ta si mai poti 
+sa setezi ce event vrei(exista eventuri de taco de christmas si de horror).
+Admin coments contime doar rebirth coins cate vrei.
 
 
 
