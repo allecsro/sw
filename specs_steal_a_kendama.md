@@ -1,4 +1,5 @@
 #Steal a Kendama
 
-Start
+jocul pe care vreau sa mi-l creezi.
+
 
