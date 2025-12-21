@@ -1,4 +1,4 @@
-#Steal a Kendama
+# Steal a Kendama
 
 Jocul pe care vreau sa mi-l creezi.vreau sa se numeasca"steal a Kendama".
 Jocul acesta vreau sa contina mai multe servere unele vor fii publice si cele private care costa 50 Dolari/luna. 
@@ -12,7 +12,7 @@ cele special sunt kenbamele: krom,sweets,europa,usa,tera si X si cele og sunt Ke
 kendama decat care este in stoc.
 
 ---
-##Cazuri de utilizare
+## Cazuri de utilizare
 
 ###Cazul 1: înscrierea jucatorului
 **Pasul 1: creezi contul**
