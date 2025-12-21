@@ -22,7 +22,7 @@ Admin coments contime doar maximul de rebirth coins cate vrei.
 
 ###Cazul 2: Desfasurarea jocului fiecare jucator incepe cu 750coins cand adnimul seteaza un event, eventul apare pe toate serverele si baza incepe cu 10 patratele in care se pun kendamele si patratele cresc infunctie de cate rebirth teai dat exista un magazin din care poti sa cumperi o kendama dar unele nu sunt in stoc jucatori pot sa fure kendame dela alti jucatori si suntniste grati si apesi pe un buton si se inchid. Ownerul si super adminul au un skin diferit de 
 ceilaltijucatori.Kendamele og costa 1,000,000T coins si dau 1T coins pe secunda .Kendamele slecial costa 10B coins si dau pe secunda 2B coins .Kendamele rare costa
-567coins si da 299 coins pe secunda.
+567coins si da 299 coins pe secunda. Toti ceilalti jucatori au acelas skin inafara de owner si super admin.
 
 
 
